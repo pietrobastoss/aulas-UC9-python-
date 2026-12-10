@@ -1,2 +1,2 @@
-# Nesta etapa, o projeto utiliza somente a biblioteca padrão do Python.
-# Dependências externas serão adicionadas quando forem necessárias nas próximas aulas.
+
+mysql-connector-python==26.10.0
